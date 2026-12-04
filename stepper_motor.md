@@ -71,5 +71,13 @@ A stepper motor doesn't just spin freely like a normal motor. It moves in small 
 ## Peer Support
 Dylan assisted me in building the motor
 
-## Next step
-Mount the ultrasonic sensor on the motor so it can take distance readings as it turns.
+## Project Plan & Progress
+
+**Overall plan:** The goal is to build a scanner that can "see" the shape of the room around it. An ultrasonic sensor measures distance, and a stepper motor turns the sensor so it can take readings in different directions. First I'm making a 2D scanner that spins in a circle. After that, the plan is to work up to a 3D scanner by adding a second motor that tilts the sensor up and down.
+
+**Where I am:** I got one stepper motor working with the A4988 driver. It turns one full rotation, then back.  Now I'm adding a second motor and a second A4988 driver. Both drivers share the same Arduino and the same 12V power supply, using the rails on the breadboard. 
+
+**Next steps:**
+1. Get both motors running at the same time.
+2. Mount the ultrasonic sensor on the motor.
+3. Have the Arduino take a distance reading after each step, so it builds a map of what's around it.
