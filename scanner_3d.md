@@ -1,7 +1,7 @@
-# Unit 2: Building a 3D Scanner with Stepper Motors
+# Unit 5: Building a 3D Scanner with Stepper Motors
 
 ## Overview
-For Unit 2, I built a simple 3D scanner. It uses two stepper motors and an IR distance sensor. The bottom motor turns the sensor left and right, while the top one tilts it up and down. The sensor measures how far away things are at each turning point, or each spot, and the Python program on my laptop turns the points into a data plot, which shows a 3D dot picture. I was able to complete my first motor relatively fast, but my second motor took a lot of time.
+For Unit 5, I built a simple 3D scanner. It uses two stepper motors and an IR distance sensor. The bottom motor turns the sensor left and right, while the top one tilts it up and down. The sensor measures how far away things are at each turning point, or each spot, and the Python program on my laptop turns the points into a data plot, which shows a 3D dot picture. I was able to complete my first motor relatively fast, but my second motor took a lot of time.
 
 ## How the scanner works
 My scanner has two motors. The bottom motor turns left and right, and the top one tilts up and down. The scanner can scan the distance of objects, and using the Python code, it can map out a dot where each distance touches. The dots can plot out what the shape of the object is.
